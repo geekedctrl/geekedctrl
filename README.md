@@ -1,12 +1,42 @@
-## 🌐 Portfolio Website
+<div align="center">
 
-[![Website](https://img.shields.io/badge/Visit%20My%20Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white)](https://geekedctrl.github.io/CV/)
+# Karthikean Pathmanathan
 
+**Network Security student at Sunway University, Malaysia**
 
-## 🌐 Socials:
+I build practical software and explore how to make systems more secure.
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/madeby_urmom) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthikean-pathmanathan/) [![Quora](https://img.shields.io/badge/Quora-%23B92B27.svg?logo=Quora&logoColor=white)](https://quora.com/profile/https://www.quora.com/profile/Karthik-3878) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:pkartikean@gmail.com)
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=2F81F7&center=true&vCenter=true&width=520&lines=Defensive+security;Full-stack+web+apps;Automation+and+self-hosting" alt="Defensive security, full-stack web apps, automation and self-hosting" />
 
-# 💻 Tech Stack:
+[![Portfolio](https://img.shields.io/badge/Portfolio-2F81F7?style=for-the-badge)](https://geekedctrl.github.io/CV/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/karthikean-pathmanathan/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pkartikean@gmail.com)
 
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=flat&logo=php&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat&logo=powershell&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Rust](https://img.shields.io/badge/rust-%23000000.svg?style=flat&logo=rust&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=flat&logo=windows-terminal&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=.net&logoColor=white) ![Svelte](https://img.shields.io/badge/svelte-%23f1413d.svg?style=flat&logo=svelte&logoColor=white) ![SvelteKit](https://img.shields.io/badge/sveltekit-%23ff3e00.svg?style=flat&logo=svelte&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=flat&logo=npm&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=flat&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=flat&logo=chart.js&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=flat&logo=angular&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=flat&logo=apache&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=flat&logo=nginx&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=flat&logo=sqlite&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=flat&logo=PyTorch&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Storybook](https://img.shields.io/badge/-Storybook-FF4785?style=flat&logo=storybook&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=flat&logo=prettier&logoColor=black) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=flat&logo=Raspberry-Pi) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=flat&logo=kubernetes&logoColor=white) ![Next.js](https://img.shields.io/badge/next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
+Open to internships and collaboration
+
+</div>
+
+## Projects
+
+| Project | What it does | Built with |
+|---------|--------------|------------|
+| **[Slate](https://github.com/geekedctrl/slate)** ([live](https://slate.obsidian.cam)) | Financial research workspace: charts, watchlists, portfolios, research journals and an AI assistant | TypeScript, Next.js, Express, PostgreSQL |
+| **Tap** (private repo) | Installable web app for keeping the people you meet: share cards by link, phone bump or paper-card scan | React, TypeScript, Firebase |
+| **[Healthcare Intrusion Detection](https://geekedctrl.github.io/CV/pages/projects/)** (capstone) | AI-assisted threat detection in an isolated healthcare-network testbed | Python, Suricata, pfSense, scikit-learn |
+| **[MT5 Market Gateway](https://github.com/geekedctrl/portable-mt5-scraper)** | Collects live quotes and candle history from MetaTrader 5 and serves them through a read-only dashboard | Python, SQLite, Docker |
+| **[WSL Manager](https://github.com/geekedctrl/wsl-management-tool)** (preview) | Windows desktop app for managing WSL distros | C#, WinUI, PowerShell |
+| **[ParkEase](https://github.com/geekedctrl/parklah)** (MVP) | Campus parking reservations, visits and capacity | React, FastAPI, PostgreSQL |
+| **[LorrySystem Marketing](https://github.com/geekedctrl/marketing-system)** | Lead management and marketing approvals in one dashboard | Python, FastAPI, PostgreSQL |
+| **[Chaotic-Map RNGs](https://github.com/geekedctrl/Random-Number-Generators-and-Chaotic-Maps)** | Compares strong and weak random number generators using 14 NIST statistical tests | Python |
+
+## Tech stack
+
+**Web**
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,express" alt="TypeScript, React, Next.js, Express" />
+
+**Backend and desktop**
+
+<img src="https://skillicons.dev/icons?i=python,fastapi,cs,dotnet,powershell" alt="Python, FastAPI, C#, .NET, PowerShell" />
+
+**Data and infrastructure**
+
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,redis,firebase,docker,githubactions" alt="PostgreSQL, SQLite, Redis, Firebase, Docker, GitHub Actions" />
